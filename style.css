@@ -1,0 +1,47 @@
+
+body {
+background-color: black;
+/* width: 100%;
+height: auto; */
+}
+.main {
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 12%);
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 100px auto 100px auto;
+    padding: 20px 100px 20px 100px;
+    gap: 10px;
+}
+.main img {
+border-radius: 50%;    
+}
+.main h2 {
+color: hsl(0, 0%, 100%);    
+}
+.main h5 {
+    color: hsl(75, 94%, 57%);
+    margin-top: -11px;
+}
+
+.main p {
+    color: hsl(0, 0%, 100%);
+    margin-top: -15px;
+  
+}
+
+a {
+    color: hsl(0, 0%, 100%);
+    text-decoration: none;
+    margin-left: 47px;
+}
+.links {
+border-radius: 4px; 
+width: 100%; 
+background-color: hsl(0, 0%, 20%);  
+padding: 10px;
+margin: 10px;    
+}
